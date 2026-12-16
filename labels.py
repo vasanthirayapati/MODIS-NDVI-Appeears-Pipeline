@@ -32,8 +32,6 @@ STATE_LABEL_OFFSETS = {
     "Dadra & Nagar Haveli": (0.5, -0.3),
     "Andaman & Nicobar Islands": (0.8, -1.8),
     "Daman & Diu": (-1.2,0),
-    
-    
 }
 
 
