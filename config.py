@@ -1,4 +1,3 @@
-
 # MODIS NDVI Pipeline Configuration
 
 import os
