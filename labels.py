@@ -49,6 +49,9 @@ DISTRICT_LABEL_WRAP = {
 
     #Madhya Pradesh
     "Agar Malwa": "Agar\nMalwa",
+    "Khandwa (East Nimar)": "Khandwa\n(East Nimar)",
+    "Hoshangabad (Narmadapuram)": "Hoshangabad\n(Narmadapuram)",
+    "Khargone (West Nimar)": "Khargone\n(West Nimar)",
 
     #Uttar Pradesh
     "Gautam Buddha Nagar":"Gautam\nBuddha\nNagar",
@@ -87,6 +90,11 @@ DISTRICT_LABEL_WRAP = {
     "Cooch Behar": "Cooch\nBehar",
     "24 Paraganas North": "24\nParaganas\nNorth",
     "24 Paraganas South":"24 Paraganas\nSouth",
+
+    #Bihar
+    "Kaimur (Bhabua)" : "Kaimur\n(Bhabua)",
+    "Purbi Champaran" : "Purbi\nChamparan",
+    "Pashchim Champaran" : "Pashchim\nChamparan",
 }
 
 DISTRICT_LABEL_SHIFT = {
