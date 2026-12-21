@@ -275,5 +275,16 @@ DISTRICT_LABEL_SHIFT = {
     "Kalimpong": (0,0.03),
     "Jhargram":(0,-0.1),
     "24 Paraganas North":(0,0.09),
+
+    #Bihar
+    "Sheikhpura" : (0,-0.1),
+    "Munger" : (0,0.1),
+    "Jehanabad" :(0,-0.1),
+    "Saharsa" : (0, 0.1),
+    "Purnia" : (-0.05, 0.1),
+    "Samastipur" : (-0.05,0.1),
+    "Purbi Champaran" : (0, 0.1),
+    "Paschim Champaran" : (0.05, 0),
+    "Sheohar" : (0, -0.05)
 }
 
